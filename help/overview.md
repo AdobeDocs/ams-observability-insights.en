@@ -13,7 +13,7 @@ If you are responsible for service reliability, incident response, or performanc
 
 ## Observability Insights Whitepaper
 
-[Download the Observability Insights Whitepaper](v2-assets/Observability_Insights_Overview.pdf)
+[Download the Observability Insights Whitepaper](v2-assets/Observability_Insights_Overview1.pdf)
 
 ## Why teams use Observability Insights? {#why-teams-use-observability-insights}
 
